@@ -1,5 +1,7 @@
 # Gemini Decision 2 Scoring & Routing Microservice
 
+[![CI](https://github.com/nazaa-arch/gemini-decision2-scoring-router/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/gemini-decision2-scoring-router/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Low-latency **Python (FastAPI / stdlib HTTP)** + **TypeScript (Next.js)** scoring and intent-routing microservice modeled for **Gemini Decision 2** calibrated probability routing (`120–170 ms` target latency, `$0` output token cost).
 
 Built for high-volume ticket classification, operational alert triage, and cost-aware LLM tier routing—while running completely offline out-of-the-box with zero required `pip` installs.
