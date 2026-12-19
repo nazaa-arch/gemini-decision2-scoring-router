@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-decision2-scoring-router"
+version = "0.1.0"
+description = "Low-latency FastAPI + TypeScript scoring and intent-routing microservice modeled for Gemini Decision 2 probability routing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = ["fastapi>=0.115.0", "uvicorn>=0.32.0"]
+
+[project.scripts]
+gemini-decision2-router = "gemini_decision2_router.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gemini_decision2_router*"]

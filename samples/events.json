@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TCK-1042",
+    "preset": "ticket_triage",
+    "text": "The ceramic mug I ordered on Monday arrived cracked and shattered."
+  },
+  {
+    "id": "TCK-1043",
+    "preset": "ticket_triage",
+    "text": "I was double-charged $49.00 on invoice #8821 and need a refund."
+  },
+  {
+    "id": "ALT-9001",
+    "preset": "alert_triage",
+    "text": "P0 Sev1 production outage: primary checkout-api unreachable in us-east-1."
+  },
+  {
+    "id": "INT-3304",
+    "preset": "intent_routing",
+    "text": "Help debug a Python 500 error in our PostgreSQL query handler."
+  }
+]

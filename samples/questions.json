@@ -1,0 +1,26 @@
+{
+  "is_damaged": {
+    "type": "noul",
+    "instructions": "Did the customer report a damaged or broken item?"
+  },
+  "queue": {
+    "type": "choice",
+    "instructions": "Which support queue should handle this ticket?",
+    "criteria": {
+      "billing": "Payment, invoice, or refund questions.",
+      "replacements": "Damaged, cracked, missing, or wrong items.",
+      "technical": "API errors, login issues, or bugs.",
+      "general": "General questions and feedback."
+    }
+  },
+  "severity": {
+    "type": "score",
+    "instructions": "Rate customer impact severity from 0 (minor) to 3 (critical).",
+    "criteria": [
+      "Informational inquiry with no impact.",
+      "Minor friction or billing question.",
+      "Broken shipment or degraded customer workflow.",
+      "Critical outage or security incident."
+    ]
+  }
+}

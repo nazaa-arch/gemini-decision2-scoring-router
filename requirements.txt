@@ -1,0 +1,4 @@
+# Core package and stdlib HTTP server require zero third-party packages.
+# Uncomment below for optional ASGI / FastAPI deployment:
+# fastapi>=0.115.0
+# uvicorn>=0.32.0
