@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gemini-decision2-scoring-router"
-version = "0.1.0"
+version = "1.0.0"
 description = "Low-latency FastAPI + TypeScript scoring and intent-routing microservice modeled for Gemini Decision 2 probability routing."
 readme = "README.md"
 requires-python = ">=3.11"
